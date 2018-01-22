@@ -12,4 +12,4 @@ S prispevanjem v ta projekt boste:
 
 ### KAKO ZAČETI
 
-Mi pozdravljamo vaše prispevke v ta projekt. 
+Mi pozdravljamo vse vaše prispevke v ta projekt. Veseli smo, da boste postali del skupnosti Testgit in komaj čakamo na vaše prispevke!
