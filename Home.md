@@ -13,3 +13,7 @@ S prispevanjem v ta projekt boste:
 ### KAKO ZAČETI
 
 Mi pozdravljamo vse vaše prispevke v ta projekt. Veseli smo, da boste postali del skupnosti Testgit in komaj čakamo na vaše prispevke!
+
+### Uporabne povezave
+* [W3Schools](https://www.w3schools.com/)
+* [JavaScript Tutorial](https://www.w3schools.com/js/)
